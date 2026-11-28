@@ -5366,17 +5366,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-4489259943",
    "published": "2026-11-12",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : freelance"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -5411,17 +5408,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-to-the-ceo-at-voodoo-4442473825",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -5519,17 +5513,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-vates-vms-4484452167",
    "published": "2026-11-18",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -5630,17 +5621,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-to-cto-f-m-at-betclic-group-4429701613",
    "published": "2026-11-13",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -5788,7 +5776,7 @@
    "url": "https://fr.linkedin.com/jobs/view/associate-business-consultant-entry-level-life-sciences-consulting-at-veeva-systems-4479327998",
    "published": "2026-11-27",
    "contract": "Freelance / contrat",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 25,
    "why": [
@@ -5878,16 +5866,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-op%C3%A9rationnelle-%E2%80%93-secteur-assurance-f-h-at-pwc-france-4479009000",
    "published": "2026-11-25",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6014,16 +6002,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-op%C3%A9rations-optimisation-des-processus-assurance-h-f-at-mondassur-4479539956",
    "published": "2026-11-09",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6038,16 +6026,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-op%C3%A9rations-f-h-at-thales-4476717403",
    "published": "2026-11-19",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6086,16 +6074,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chef-de-projets-performance-organisation-strat%C3%A9gie-f-h-at-timac-agro-international-4476788459",
    "published": "2026-11-20",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (stratégie)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6158,16 +6146,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founders-associate-internship-at-raison-4488255039",
    "published": "2026-11-11",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 75,
    "why": [
     "poste cible (founders associate)",
-    "format : stage"
+    "format : stage, freelance"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6182,17 +6171,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-ceo-chief-of-staff-intern-jan-2027-6mois-at-tamtam-4490734443",
    "published": "2026-11-13",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 65,
+   "score": 85,
    "why": [
     "poste cible (chief of staff)",
-    "format : stage",
+    "format : stage, freelance",
     "démarrage début 2027 / ASAP"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6231,17 +6221,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-ceo-start-up-saas-janvier-2027-at-incenteev-4488181352",
    "published": "2026-11-27",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 65,
+   "score": 85,
    "why": [
     "poste cible (bras droit)",
-    "format : stage",
+    "format : stage, freelance",
     "démarrage début 2027 / ASAP"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6377,16 +6368,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-ey-parthenon-services-financiers-h-f-at-ey-parthenon-4473647746",
    "published": "2026-11-17",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-13",
@@ -6868,16 +6859,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/growth-strategy-data-analyst-intern-m-f-n-at-hellofresh-4384325686",
    "published": "2026-11-24",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 55,
    "why": [
     "poste proche (strategy)",
-    "format : stage"
+    "format : stage, freelance"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-14",
@@ -8821,16 +8813,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-m-f-at-roundtable-4490932454",
    "published": "2026-11-16",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-16",
@@ -8845,16 +8837,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-performance-processus-des-op%C3%A9rations-commerciales-%E2%80%93-pr-accessoires-h-f-at-manitou-group-4490103016",
    "published": "2026-11-16",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-16",
@@ -11236,16 +11228,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-du-ceo-h-f-%E2%80%93-op%C3%A9rations-croissance-%E2%80%93-startup-%C3%A0-impact-at-lubia-4492409383",
    "published": "2026-11-19",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 80,
    "why": [
     "poste cible (bras droit)",
-    "format : stage"
+    "format : stage, freelance"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-19",
@@ -11730,16 +11723,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-e-junior-strat%C3%A9gie-innovation-secteur-public-at-impulse-partners-a-fast-lane-for-innovation-4492198424",
    "published": "2026-11-19",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (stratégie)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-19",
@@ -11754,16 +11747,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant%C2%B7e-junior-strat%C3%A9gie-innovation-secteurs-%C3%A9nergie-industrie-environnement-at-impulse-partners-a-fast-lane-for-innovation-4492507241",
    "published": "2026-11-19",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (stratégie)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-19",
@@ -13215,17 +13208,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-digital-it-f-h-at-groupe-roullier-4436382297",
    "published": "2026-11-08",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-23",
    "alt_urls": []
@@ -13662,17 +13652,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-anonyme-4494324391",
    "published": "2026-11-24",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-24",
    "alt_urls": []
@@ -13758,16 +13745,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/analyste-strat%C3%A9gie-stage-h-f-at-quipment-4493729324",
    "published": "2026-11-23",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 55,
    "why": [
     "poste proche (stratégie)",
-    "format : stage"
+    "format : stage, freelance"
    ],
    "formats": [
-    "internship"
+    "internship",
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-24",
@@ -14054,17 +14042,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-cryptonext-security-4494651652",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-25",
    "alt_urls": []
@@ -14078,16 +14063,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-cdi-theodo-data-ai-paris-at-theodo-4494610152",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 60,
    "why": [
     "poste cible (chief of staff)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-25",
@@ -14382,7 +14367,7 @@
    "source": "WTTJ",
    "title": "Responsable Développement Commercial - H/F",
    "company": "R3",
-   "location": "Bordeaux, Paris",
+   "location": "Paris, Bordeaux",
    "countries": [
     "FR"
    ],
@@ -14587,14 +14572,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-to-the-ceo-at-bealy-medical-4495502902",
    "published": "2026-11-26",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 60,
    "why": [
-    "poste cible (chief of staff)"
+    "poste cible (chief of staff)",
+    "format : freelance"
    ],
-   "formats": [],
+   "formats": [
+    "freelance"
+   ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-26",
    "alt_urls": []
@@ -14730,16 +14718,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-partenariats-m-a-%E2%80%93-assurance-f-h-at-cyn%C3%A9g%C3%A9-conseil-4495530110",
    "published": "2026-11-26",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "",
    "company_size": "",
-   "score": 30,
+   "score": 25,
    "why": [
-    "format : freelance",
+    "format : temps partiel",
     "profil : partenariats, conseil"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-27",
@@ -15073,6 +15061,50 @@
    "formats": [
     "part_time"
    ],
+   "last_seen": "2026-11-28",
+   "first_seen": "2026-11-28",
+   "alt_urls": []
+  },
+  "li-4496043247": {
+   "id": "li-4496043247",
+   "source": "LinkedIn",
+   "title": "COO associé(e), startup greentech",
+   "company": "Tandem - Les Deeptech",
+   "location": "Saclay",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/coo-associ%C3%A9-e-startup-greentech-at-tandem-les-deeptech-4496043247",
+   "published": "2026-11-28",
+   "contract": "Freelance / contrat",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 25,
+   "why": [
+    "format : freelance"
+   ],
+   "formats": [
+    "freelance"
+   ],
+   "last_seen": "2026-11-28",
+   "first_seen": "2026-11-28",
+   "alt_urls": []
+  },
+  "li-4492128543": {
+   "id": "li-4492128543",
+   "source": "LinkedIn",
+   "title": "Founder Associate",
+   "company": "Scroll",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/founder-associate-at-scroll-4492128543",
+   "published": "2026-11-19",
+   "contract": "Temporaire",
+   "remote": "",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (founder associate)"
+   ],
+   "formats": [],
    "last_seen": "2026-11-28",
    "first_seen": "2026-11-28",
    "alt_urls": []
@@ -15456,6 +15488,18 @@
    "sources": {
     "wttj": 1991,
     "linkedin": 980,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-11-28 22:17 UTC",
+   "raw": 3031,
+   "kept": 657,
+   "new": 2,
+   "sources": {
+    "wttj": 1991,
+    "linkedin": 1040,
     "ats": 0,
     "rss": 0
    }
