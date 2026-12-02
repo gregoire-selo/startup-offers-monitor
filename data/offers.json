@@ -9976,7 +9976,7 @@
    "url": "https://fr.linkedin.com/jobs/view/strategy-consulting-intern-tmt-m-f-d-at-altman-solon-4296080452",
    "published": "2026-11-29",
    "contract": "Temporaire",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 40,
    "why": [
@@ -10001,7 +10001,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/cureety-sas/jobs/chief-financial-officer-f-h_paris",
-   "published": "2026-11-18",
+   "published": "2026-12-02",
    "contract": "full_time",
    "remote": "partial",
    "company_size": "120",
@@ -14153,7 +14153,7 @@
   "wttj-05feea0f-c7eb-4617-ba44-ccae9e960679": {
    "id": "wttj-05feea0f-c7eb-4617-ba44-ccae9e960679",
    "source": "WTTJ",
-   "title": "Acquisition Operations",
+   "title": "Strategy & Operations - Acquisition",
    "company": "Zefir",
    "location": "Paris",
    "countries": [
@@ -14164,9 +14164,9 @@
    "contract": "full_time",
    "remote": "punctual",
    "company_size": "70",
-   "score": 30,
+   "score": 50,
    "why": [
-    "poste proche (operations)",
+    "poste cible (strategy & operations)",
     "profil : intelligence artificielle, consulting"
    ],
    "formats": [],
@@ -14367,7 +14367,7 @@
    "source": "WTTJ",
    "title": "Responsable Développement Commercial - H/F",
    "company": "R3",
-   "location": "Paris, Bordeaux",
+   "location": "Bordeaux, Paris",
    "countries": [
     "FR"
    ],
@@ -16100,6 +16100,320 @@
    "last_seen": "2026-12-02",
    "first_seen": "2026-12-02",
    "alt_urls": []
+  },
+  "wttj-7cba4568-1c61-47b6-9d77-1729675da6a3": {
+   "id": "wttj-7cba4568-1c61-47b6-9d77-1729675da6a3",
+   "source": "WTTJ",
+   "title": "Chief of Staff M/F/Mx",
+   "company": "Trustpair",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/trustpair/jobs/chief-of-staff-m-f-mx_paris",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "120",
+   "score": 60,
+   "why": [
+    "poste cible (chief of staff)",
+    "format : temps partiel",
+    "profil : automatisation"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": [
+    "https://fr.linkedin.com/jobs/view/chief-of-staff-m-f-mx-at-trustpair-4495136641"
+   ]
+  },
+  "wttj-f2bb9c98-1584-4aaf-b195-b32e964e71de": {
+   "id": "wttj-f2bb9c98-1584-4aaf-b195-b32e964e71de",
+   "source": "WTTJ",
+   "title": "Chief of Staff Intern",
+   "company": "Be Wtr",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/be-wtr/jobs/bb6236b8-56d8-4659-9d41-74fc1a6df927",
+   "published": "2026-12-02",
+   "contract": "internship",
+   "remote": "partial",
+   "company_size": "23",
+   "score": 70,
+   "why": [
+    "poste cible (chief of staff)",
+    "format : stage",
+    "profil : école de commerce, conseil"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-36461988-0f4d-463f-87ab-066deecd514d": {
+   "id": "wttj-36461988-0f4d-463f-87ab-066deecd514d",
+   "source": "WTTJ",
+   "title": "Stagiaire Finance & Opérations - Janvier 2027",
+   "company": "OneFlash",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/oneflash/jobs/stagiaire-finance-operations_paris",
+   "published": "2026-12-02",
+   "contract": "internship",
+   "remote": "no",
+   "company_size": "25",
+   "score": 55,
+   "why": [
+    "poste proche (operations)",
+    "format : stage, alternance",
+    "démarrage début 2027 / ASAP"
+   ],
+   "formats": [
+    "internship",
+    "alternance"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-8264abc4-5c5a-4b22-b88c-9a7ee3b83068": {
+   "id": "wttj-8264abc4-5c5a-4b22-b88c-9a7ee3b83068",
+   "source": "WTTJ",
+   "title": "STAGE : Chargée/Chargé de mission - Coordination commerciale grands comptes internationaux F/H",
+   "company": "EDF",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/edf/jobs/stage-chargee-charge-de-mission-coordination-commerciale-grands-comptes-internationaux-f-h_paris_EDF_2KgZ5qM",
+   "published": "2026-12-02",
+   "contract": "internship",
+   "remote": "unknown",
+   "company_size": "190000",
+   "score": 45,
+   "why": [
+    "poste proche (chargé de mission)",
+    "format : stage, alternance",
+    "profil : école de commerce"
+   ],
+   "formats": [
+    "internship",
+    "alternance"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-c7fc2083-7559-47f6-8c7c-a248005be206": {
+   "id": "wttj-c7fc2083-7559-47f6-8c7c-a248005be206",
+   "source": "WTTJ",
+   "title": "Consultant(e) transformation Finance SAP S/4HANA Paris",
+   "company": "Sharp DX (ex Apsia)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/apsia/jobs/consultant-transformation-finance-sap-s-4hana-paris_paris_SDEA_XDa5Og8",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "160",
+   "score": 30,
+   "why": [
+    "format : temps partiel",
+    "profil : école de commerce, conseil, consulting"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-1646bf1a-4fd2-4b81-a15a-c3056fb3b660": {
+   "id": "wttj-1646bf1a-4fd2-4b81-a15a-c3056fb3b660",
+   "source": "WTTJ",
+   "title": "Consultant(e) transformation digitale",
+   "company": "Sharp DX (ex Apsia)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/apsia/jobs/consultant-transformation-digitale_paris_SDEA_Xr9PR8K",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "160",
+   "score": 25,
+   "why": [
+    "format : temps partiel",
+    "profil : conseil, consulting"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-d2fc1e47-0a09-41f9-9b04-a01db26a3ee7": {
+   "id": "wttj-d2fc1e47-0a09-41f9-9b04-a01db26a3ee7",
+   "source": "WTTJ",
+   "title": "Expert(e) Microsoft Dynamics 365 F&O",
+   "company": "Sharp DX (ex Apsia)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/apsia/jobs/expert-microsoft-dynamics-365-f-o_paris_SDEA_D7Ammx0",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "160",
+   "score": 25,
+   "why": [
+    "format : temps partiel",
+    "profil : conseil, consulting"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-d1c90365-ef49-49bc-b068-2f7989178ef6": {
+   "id": "wttj-d1c90365-ef49-49bc-b068-2f7989178ef6",
+   "source": "WTTJ",
+   "title": "Responsable Applicatif CRM Paris",
+   "company": "Sharp DX (ex Apsia)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/apsia/jobs/responsable-applicatif-crm-paris_paris",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "160",
+   "score": 35,
+   "why": [
+    "format : temps partiel",
+    "profil : automatisation, automation, conseil, consulting"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "wttj-e67c4d13-993b-433b-a532-31ecec7da547": {
+   "id": "wttj-e67c4d13-993b-433b-a532-31ecec7da547",
+   "source": "WTTJ",
+   "title": "Responsable recrutement - H/F",
+   "company": "Accenture France",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/accenture-france/jobs/charge-de-recrutement-experimente-h-f_paris",
+   "published": "2026-12-02",
+   "contract": "full_time",
+   "remote": "punctual",
+   "company_size": "750000",
+   "score": 25,
+   "why": [
+    "format : temps partiel",
+    "profil : conseil, consulting"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "li-4491453383": {
+   "id": "li-4491453383",
+   "source": "LinkedIn",
+   "title": "Infrastructure Development & Partnerships Associate",
+   "company": "Atoms",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/infrastructure-development-partnerships-associate-at-atoms-4491453383",
+   "published": "2026-11-18",
+   "contract": "Freelance / contrat",
+   "remote": "",
+   "company_size": "",
+   "score": 25,
+   "why": [
+    "format : freelance",
+    "profil : partnerships"
+   ],
+   "formats": [
+    "freelance"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "li-4495158596": {
+   "id": "li-4495158596",
+   "source": "LinkedIn",
+   "title": "Founder Associate Intern",
+   "company": "Nūmi®",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/founder-associate-intern-at-n%C5%ABmi%C2%AE-4495158596",
+   "published": "2026-12-02",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 55,
+   "why": [
+    "poste cible (founder associate)",
+    "format : stage"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
+  },
+  "li-4495170298": {
+   "id": "li-4495170298",
+   "source": "LinkedIn",
+   "title": "Bras droit CEO - Stage (H/F)",
+   "company": "Climb",
+   "location": "Ville de Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/bras-droit-ceo-stage-h-f-at-climb-4495170298",
+   "published": "2026-12-02",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 55,
+   "why": [
+    "poste cible (bras droit)",
+    "format : stage"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-02",
+   "alt_urls": []
   }
  },
  "runs": [
@@ -16552,6 +16866,18 @@
    "sources": {
     "wttj": 2050,
     "linkedin": 1140,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-02 13:23 UTC",
+   "raw": 3255,
+   "kept": 747,
+   "new": 12,
+   "sources": {
+    "wttj": 2055,
+    "linkedin": 1200,
     "ats": 0,
     "rss": 0
    }
