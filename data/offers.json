@@ -5776,7 +5776,7 @@
    "url": "https://fr.linkedin.com/jobs/view/associate-business-consultant-entry-level-life-sciences-consulting-at-veeva-systems-4479327998",
    "published": "2026-11-27",
    "contract": "Freelance / contrat",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 25,
    "why": [
@@ -6552,16 +6552,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-analyst-tech-ai-at-mckinsey-company-4465084460",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (business analyst)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-13",
@@ -8814,16 +8814,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-m-f-at-roundtable-4490932454",
    "published": "2026-11-16",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-16",
@@ -10474,16 +10474,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/analyste-strat%C3%A9gie-d%C3%A9veloppement-at-avril-4490882151",
    "published": "2026-11-18",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-18",
@@ -10746,18 +10746,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-excellence-director-at-ubisoft-paris-studio-4491311483",
    "published": "2026-11-18",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste cible (business operations)",
-    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-18",
    "alt_urls": []
@@ -13258,18 +13255,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-%E2%80%93-banque-h-f-at-tenzing-conseil-4493639157",
    "published": "2026-11-23",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance",
     "profil : conseil"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-23",
    "alt_urls": []
@@ -13803,16 +13797,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/junior-consultant-en-strat%C3%A9gie-et-innovation-d%C3%A9fense-et-a%C3%A9rospatiale-at-starburst-4494365871",
    "published": "2026-11-24",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-24",
@@ -14146,16 +14140,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/kering-strategy-analyst-at-kering-4494600589",
    "published": "2026-11-25",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (strategy)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-25",
@@ -14726,16 +14720,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-partenariats-m-a-%E2%80%93-assurance-f-h-at-cyn%C3%A9g%C3%A9-conseil-4495530110",
    "published": "2026-11-26",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "",
    "company_size": "",
-   "score": 30,
+   "score": 25,
    "why": [
-    "format : freelance",
+    "format : temps partiel",
     "profil : partenariats, conseil"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-27",
@@ -15156,14 +15150,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-associate-at-inflowpay-4496083911",
    "published": "2026-11-29",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 55,
    "why": [
-    "poste cible (founder associate)"
+    "poste cible (founder associate)",
+    "format : temps partiel"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-11-29",
    "alt_urls": []
@@ -17342,16 +17339,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-at-tracklab-4497319399",
    "published": "2026-12-03",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-04",
@@ -17366,18 +17363,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-lead-at-merge-4498525132",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste cible (business operations)",
-    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-04",
    "alt_urls": []
@@ -17590,16 +17584,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/merchant-operations-optimization-associate-at-alma-4497688199",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-04",
@@ -17776,6 +17770,30 @@
    ],
    "formats": [
     "internship"
+   ],
+   "last_seen": "2026-12-05",
+   "first_seen": "2026-12-05",
+   "alt_urls": []
+  },
+  "li-4495318388": {
+   "id": "li-4495318388",
+   "source": "LinkedIn",
+   "title": "Business Analyst (F/M/X)",
+   "company": "Solvay",
+   "location": "Lyon",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/business-analyst-f-m-x-at-solvay-4495318388",
+   "published": "2026-11-27",
+   "contract": "Temps partiel",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 35,
+   "why": [
+    "poste proche (business analyst)",
+    "format : temps partiel"
+   ],
+   "formats": [
+    "part_time"
    ],
    "last_seen": "2026-12-05",
    "first_seen": "2026-12-05",
@@ -18304,6 +18322,18 @@
    "sources": {
     "wttj": 2081,
     "linkedin": 960,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-05 22:31 UTC",
+   "raw": 3100,
+   "kept": 684,
+   "new": 1,
+   "sources": {
+    "wttj": 2080,
+    "linkedin": 1020,
     "ats": 0,
     "rss": 0
    }
