@@ -5731,7 +5731,7 @@
    "url": "https://fr.linkedin.com/jobs/view/ctpo-at-blue-search-conseil-4040129042",
    "published": "2026-12-04",
    "contract": "Freelance / contrat",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 25,
    "why": [
@@ -5866,16 +5866,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-op%C3%A9rationnelle-%E2%80%93-secteur-assurance-f-h-at-pwc-france-4479009000",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Stage",
    "remote": "fulltime",
    "company_size": "",
    "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : temps partiel"
+    "format : stage"
    ],
    "formats": [
-    "part_time"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-13",
@@ -5984,14 +5984,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/finance-strategy-ops-analyst-f-h-at-pennylane-4487511989",
    "published": "2026-11-26",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 55,
    "why": [
-    "poste cible (strategy & ops)"
+    "poste cible (strategy & ops)",
+    "format : temps partiel"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -6029,16 +6032,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-op%C3%A9rations-f-h-at-thales-4476717403",
    "published": "2026-11-19",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-13",
@@ -6077,16 +6080,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chef-de-projets-performance-organisation-strat%C3%A9gie-f-h-at-timac-agro-international-4476788459",
    "published": "2026-11-20",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-13",
@@ -6222,18 +6225,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-ceo-start-up-saas-janvier-2027-at-incenteev-4488181352",
    "published": "2026-11-27",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 85,
+   "score": 65,
    "why": [
     "poste cible (bras droit)",
-    "format : stage, freelance",
+    "format : stage",
     "démarrage début 2027 / ASAP"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-13",
@@ -8839,16 +8841,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-performance-processus-des-op%C3%A9rations-commerciales-%E2%80%93-pr-accessoires-h-f-at-manitou-group-4490103016",
    "published": "2026-11-16",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-16",
@@ -9978,18 +9980,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-consulting-intern-tmt-m-f-d-at-altman-solon-4296080452",
    "published": "2026-11-29",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
     "poste proche (strategy)",
-    "format : stage, freelance",
+    "format : stage",
     "profil : consulting"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-17",
@@ -10748,18 +10749,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-excellence-director-at-ubisoft-paris-studio-4491311483",
    "published": "2026-11-18",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste cible (business operations)",
-    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-18",
    "alt_urls": []
@@ -11296,7 +11294,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "first_seen": "2026-11-19",
    "alt_urls": []
   },
@@ -13260,15 +13258,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-%E2%80%93-banque-h-f-at-tenzing-conseil-4493639157",
    "published": "2026-11-23",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 25,
+   "score": 40,
    "why": [
     "poste proche (stratégie)",
+    "format : temps partiel",
     "profil : conseil"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-23",
    "alt_urls": []
@@ -13754,17 +13755,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/analyste-strat%C3%A9gie-stage-h-f-at-quipment-4493729324",
    "published": "2026-11-23",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-24",
@@ -13903,14 +13903,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founders-associate-at-lucis-yc-p25-4494423661",
    "published": "2026-11-24",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 65,
    "why": [
-    "poste cible (founders associate)"
+    "poste cible (founders associate)",
+    "format : freelance"
    ],
-   "formats": [],
+   "formats": [
+    "freelance"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-25",
    "alt_urls": []
@@ -14074,16 +14077,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-cdi-theodo-data-ai-paris-at-theodo-4494610152",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Stage",
    "remote": "fulltime",
    "company_size": "",
    "score": 55,
    "why": [
     "poste cible (chief of staff)",
-    "format : temps partiel"
+    "format : stage"
    ],
    "formats": [
-    "part_time"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-25",
@@ -14559,16 +14562,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-des-op%C3%A9rations-retail-western-europe-at-le-creuset-4493776532",
    "published": "2026-11-23",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-26",
@@ -14604,16 +14607,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/corporate-development-leader-m-w-d-at-air-liquide-healthcare-4495295019",
    "published": "2026-11-26",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (corporate development)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-26",
@@ -14628,16 +14631,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/corporate-development-leader-h-f-at-air-liquide-healthcare-4495259986",
    "published": "2026-11-26",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (corporate development)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-26",
@@ -14726,16 +14729,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-partenariats-m-a-%E2%80%93-assurance-f-h-at-cyn%C3%A9g%C3%A9-conseil-4495530110",
    "published": "2026-11-26",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "",
    "company_size": "",
-   "score": 25,
+   "score": 30,
    "why": [
-    "format : temps partiel",
+    "format : freelance",
     "profil : partenariats, conseil"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-27",
@@ -15386,16 +15389,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/cdi-chief-of-staff-h-f-at-mediaperformances-4495975580",
    "published": "2026-11-30",
-   "contract": "Temps partiel",
+   "contract": "Stage",
    "remote": "fulltime",
    "company_size": "",
    "score": 55,
    "why": [
     "poste cible (chief of staff)",
-    "format : temps partiel"
+    "format : stage"
    ],
    "formats": [
-    "part_time"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-11-30",
@@ -16024,16 +16027,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/associate-consultant-%E2%80%93-strat%C3%A9gie-politique-de-sant%C3%A9-cdi-at-iqvia-4496645415",
    "published": "2026-12-01",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-02",
@@ -16048,16 +16051,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-interne-en-strat%C3%A9gie-data-ia-h-f-at-cr%C3%A9dit-mutuel-ark%C3%A9a-4493431805",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-02",
@@ -16072,17 +16075,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/ai-strategy-and-governance-stage-de-fin-d-%C3%A9tudes-h-f-at-wavestone-4494555292",
    "published": "2026-11-30",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 35,
    "why": [
     "poste proche (strategy)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-02",
@@ -16389,17 +16391,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-associate-intern-at-n%C5%ABmi%C2%AE-4495158596",
    "published": "2026-12-02",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 75,
+   "score": 55,
    "why": [
     "poste cible (founder associate)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-02",
@@ -16414,17 +16415,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/bras-droit-ceo-stage-h-f-at-climb-4495170298",
    "published": "2026-12-02",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 75,
+   "score": 55,
    "why": [
     "poste cible (bras droit)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-02",
@@ -16681,7 +16681,7 @@
    "source": "WTTJ",
    "title": "Stage – Chef de projet Marketing & Développement Filières Durables (H/F)",
    "company": "InVivo",
-   "location": "Nogent-sur-Seine, La Défense",
+   "location": "La Défense, Nogent-sur-Seine",
    "countries": [
     "FR"
    ],
@@ -16713,14 +16713,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-bereal-at-bereal-4497671660",
    "published": "2026-12-02",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 55,
    "why": [
-    "poste cible (chief of staff)"
+    "poste cible (chief of staff)",
+    "format : temps partiel"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-03",
    "alt_urls": []
@@ -16827,15 +16830,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-director-paris-at-alvarez-marsal-4497875090",
    "published": "2026-12-03",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 25,
+   "score": 40,
    "why": [
     "poste cible (business operations)",
+    "format : temps partiel",
     "intitulé plutôt senior"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-03",
    "alt_urls": []
@@ -17368,18 +17374,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-lead-at-merge-4498525132",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste cible (business operations)",
-    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-04",
    "alt_urls": []
@@ -17393,16 +17396,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-e-junior-strat%C3%A9gie-innovation-secteur-public-at-impulse-partners-a-fast-lane-for-innovation-4497339995",
    "published": "2026-12-03",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-04",
@@ -17417,16 +17420,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant%C2%B7e-junior-strat%C3%A9gie-innovation-secteurs-%C3%A9nergie-industrie-environnement-at-impulse-partners-a-fast-lane-for-innovation-4495753633",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-04",
@@ -17616,18 +17619,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-%E2%80%93-g%C3%A9n%C3%A9raliste-h-f-at-tenzing-conseil-4493630777",
    "published": "2026-11-23",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance",
     "profil : conseil"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-04",
    "alt_urls": []
@@ -17641,16 +17641,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-mission-strat%C3%A9gie-gouvernance-r%C3%A9seau-agent-f-h-cdi-at-abeille-assurances-4495813454",
    "published": "2026-11-27",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-04",
@@ -17747,17 +17747,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-s-associate-intern-ops-ai-at-probabl-4498866340",
    "published": "2026-12-05",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 75,
+   "score": 55,
    "why": [
     "poste cible (founder's associate)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-05",
@@ -17772,17 +17771,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-operations-analyst-intern-paris-at-papernest-4498551787",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 75,
+   "score": 55,
    "why": [
     "poste cible (strategy & operations)",
-    "format : stage, freelance"
+    "format : stage"
    ],
    "formats": [
-    "internship",
-    "freelance"
+    "internship"
    ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-05",
@@ -17882,6 +17880,31 @@
     "intitulé plutôt senior"
    ],
    "formats": [],
+   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-06",
+   "alt_urls": []
+  },
+  "li-4497791815": {
+   "id": "li-4497791815",
+   "source": "LinkedIn",
+   "title": "Monetization Strategy & Operations Lead - FRITES - GBS",
+   "company": "TikTok",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/monetization-strategy-operations-lead-frites-gbs-at-tiktok-4497791815",
+   "published": "2026-12-06",
+   "contract": "Temps partiel",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (strategy & operations)",
+    "format : temps partiel",
+    "intitulé plutôt senior"
+   ],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-06",
    "first_seen": "2026-12-06",
    "alt_urls": []
@@ -18433,6 +18456,18 @@
    "sources": {
     "wttj": 2118,
     "linkedin": 880,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-06 22:31 UTC",
+   "raw": 2931,
+   "kept": 587,
+   "new": 1,
+   "sources": {
+    "wttj": 2111,
+    "linkedin": 820,
     "ats": 0,
     "rss": 0
    }
