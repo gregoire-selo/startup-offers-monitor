@@ -260,10 +260,10 @@
    "contract": "internship",
    "remote": "partial",
    "company_size": "30",
-   "score": 45,
+   "score": 40,
    "why": [
     "format : stage, temps partiel",
-    "profil : market research, partnerships"
+    "profil : partnerships"
    ],
    "formats": [
     "internship",
@@ -5776,7 +5776,7 @@
    "url": "https://fr.linkedin.com/jobs/view/associate-business-consultant-entry-level-life-sciences-consulting-at-veeva-systems-4479327998",
    "published": "2026-11-27",
    "contract": "Freelance / contrat",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 25,
    "why": [
@@ -5786,7 +5786,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -5866,16 +5866,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-op%C3%A9rationnelle-%E2%80%93-secteur-assurance-f-h-at-pwc-france-4479009000",
    "published": "2026-11-25",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (stratégie)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
@@ -5984,14 +5984,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/finance-strategy-ops-analyst-f-h-at-pennylane-4487511989",
    "published": "2026-11-26",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 55,
    "why": [
-    "poste cible (strategy & ops)"
+    "poste cible (strategy & ops)",
+    "format : temps partiel"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -6461,17 +6464,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-analyst-ceo-office-h-f-at-devoteam-4463229855",
    "published": "2026-12-02",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (ceo office)",
-    "format : freelance"
+    "poste cible (ceo office)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -6533,18 +6533,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-junior-%E2%80%93-deloitte-strategy-business-design-fsi-payments-%E2%80%93-conseil-en-strat%C3%A9gie-f-h-at-deloitte-4466883217",
    "published": "2026-11-21",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste proche (strategy)",
-    "format : freelance",
     "profil : conseil"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
    "alt_urls": []
@@ -6558,16 +6555,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-analyst-tech-ai-at-mckinsey-company-4465084460",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (business analyst)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-13",
@@ -10385,7 +10382,7 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-operations-lead-france-at-openai-4491434976",
-   "published": "2026-11-18",
+   "published": "2026-12-09",
    "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
@@ -10395,7 +10392,7 @@
     "intitulé plutôt senior"
    ],
    "formats": [],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "first_seen": "2026-11-18",
    "alt_urls": []
   },
@@ -13803,16 +13800,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/junior-consultant-en-strat%C3%A9gie-et-innovation-d%C3%A9fense-et-a%C3%A9rospatiale-at-starburst-4494365871",
    "published": "2026-11-24",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-24",
@@ -13903,17 +13900,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founders-associate-at-lucis-yc-p25-4494423661",
    "published": "2026-11-24",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 65,
+   "score": 45,
    "why": [
-    "poste cible (founders associate)",
-    "format : freelance"
+    "poste cible (founders associate)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-25",
    "alt_urls": []
@@ -14149,16 +14143,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/kering-strategy-analyst-at-kering-4494600589",
    "published": "2026-11-25",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (strategy)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-25",
@@ -14517,17 +14511,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-operations-analyst-at-pennylane-4495502128",
    "published": "2026-11-26",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (strategy & operations)",
-    "format : freelance"
+    "poste cible (strategy & operations)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-26",
    "alt_urls": []
@@ -14565,16 +14556,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/responsable-des-op%C3%A9rations-retail-western-europe-at-le-creuset-4493776532",
    "published": "2026-11-23",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-11-26",
@@ -16372,7 +16363,7 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/infrastructure-development-partnerships-associate-at-atoms-4491453383",
-   "published": "2026-11-18",
+   "published": "2026-12-09",
    "contract": "Freelance / contrat",
    "remote": "",
    "company_size": "",
@@ -16384,7 +16375,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "first_seen": "2026-12-02",
    "alt_urls": []
   },
@@ -16719,14 +16710,17 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-bereal-at-bereal-4497671660",
    "published": "2026-12-02",
-   "contract": "Temporaire",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 55,
    "why": [
-    "poste cible (chief of staff)"
+    "poste cible (chief of staff)",
+    "format : temps partiel"
    ],
-   "formats": [],
+   "formats": [
+    "part_time"
+   ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-12-03",
    "alt_urls": []
@@ -17351,16 +17345,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-at-tracklab-4497319399",
    "published": "2026-12-03",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-12-04",
@@ -17583,7 +17577,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "first_seen": "2026-12-04",
    "alt_urls": []
   },
@@ -17595,17 +17589,17 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/merchant-operations-optimization-associate-at-alma-4497688199",
-   "published": "2026-12-07",
-   "contract": "Temps partiel",
+   "published": "2026-12-09",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-12-04",
@@ -17796,16 +17790,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-analyst-f-m-x-at-solvay-4495318388",
    "published": "2026-11-27",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (business analyst)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-09",
    "first_seen": "2026-12-05",
@@ -18246,7 +18240,7 @@
    "source": "WTTJ",
    "title": "Operations Intern - SPV Tax- German Speaker",
    "company": "Roundtable",
-   "location": "Luxembourg, Paris",
+   "location": "Paris, Luxembourg",
    "countries": [
     "FR",
     "LU"
@@ -18512,7 +18506,7 @@
    "location": "Rueil-Malmaison",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/worldwide-workstation-business-operations-activation-senior-manager-at-lenovo-4483818619",
-   "published": "2026-11-18",
+   "published": "2026-12-09",
    "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
@@ -18742,6 +18736,222 @@
    "formats": [
     "internship"
    ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "wttj-0e535aaa-9d7a-411d-b63b-83cc313af60d": {
+   "id": "wttj-0e535aaa-9d7a-411d-b63b-83cc313af60d",
+   "source": "WTTJ",
+   "title": "Chief of Staff",
+   "company": "Yield (ex-Yield Studio)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/yield-studio/jobs/fb421c9c-9290-48f6-a957-08ae61474683",
+   "published": "2026-12-09",
+   "contract": "apprenticeship",
+   "remote": "partial",
+   "company_size": "60",
+   "score": 55,
+   "why": [
+    "poste cible (chief of staff)",
+    "format : alternance",
+    "profil : conseil, consulting"
+   ],
+   "formats": [
+    "alternance"
+   ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "wttj-da24d190-d44e-4767-8bef-c640923c19a0": {
+   "id": "wttj-da24d190-d44e-4767-8bef-c640923c19a0",
+   "source": "WTTJ",
+   "title": "Finance Operations Internship - Right Hand to the VP Finance",
+   "company": "Greenly",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/greenly/jobs/finance-operations-internship-right-hand-to-the-vp-finance_paris",
+   "published": "2026-12-09",
+   "contract": "internship",
+   "remote": "partial",
+   "company_size": "270",
+   "score": 40,
+   "why": [
+    "poste proche (operations)",
+    "format : stage",
+    "profil : automation"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "wttj-a9f47af3-c84c-4786-b963-e6275771fffb": {
+   "id": "wttj-a9f47af3-c84c-4786-b963-e6275771fffb",
+   "source": "WTTJ",
+   "title": "Analyste M&A / Corporate Development",
+   "company": "Galadrim",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/galadrim/jobs/analyste-m-a-corporate-development_paris",
+   "published": "2026-12-09",
+   "contract": "full_time",
+   "remote": "punctual",
+   "company_size": "180",
+   "score": 35,
+   "why": [
+    "poste proche (corporate development)",
+    "profil : école de commerce, conseil, consulting"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": [
+    "https://fr.linkedin.com/jobs/view/analyste-m-a-corporate-development-at-galadrim-4499341399"
+   ]
+  },
+  "li-4491592142": {
+   "id": "li-4491592142",
+   "source": "LinkedIn",
+   "title": "Chief of Staff",
+   "company": "Skello",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-skello-4491592142",
+   "published": "2026-12-09",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (chief of staff)"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "li-4497987451": {
+   "id": "li-4497987451",
+   "source": "LinkedIn",
+   "title": "Operations Manager - CEO Office",
+   "company": "Gladia",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/operations-manager-ceo-office-at-gladia-4497987451",
+   "published": "2026-12-09",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 25,
+   "why": [
+    "poste cible (ceo office)",
+    "intitulé plutôt senior"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "li-4499341886": {
+   "id": "li-4499341886",
+   "source": "LinkedIn",
+   "title": "CEO Office Internship",
+   "company": "Arlequin AI",
+   "location": "Ville de Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/ceo-office-internship-at-arlequin-ai-4499341886",
+   "published": "2026-12-09",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 55,
+   "why": [
+    "poste cible (ceo office)",
+    "format : stage"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "li-4299328921": {
+   "id": "li-4299328921",
+   "source": "LinkedIn",
+   "title": "Monitor Deloitte - Consultant junior Stratégie (F/H)",
+   "company": "Deloitte",
+   "location": "La Défense",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/monitor-deloitte-consultant-junior-strat%C3%A9gie-f-h-at-deloitte-4299328921",
+   "published": "2026-12-09",
+   "contract": "Freelance / contrat",
+   "remote": "",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste proche (stratégie)",
+    "format : freelance"
+   ],
+   "formats": [
+    "freelance"
+   ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "li-4498302368": {
+   "id": "li-4498302368",
+   "source": "LinkedIn",
+   "title": "Analyste Stratégie F/H",
+   "company": "GTT",
+   "location": "Saint-Rémy-lès-Chevreuse",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/analyste-strat%C3%A9gie-f-h-at-gtt-4498302368",
+   "published": "2026-12-09",
+   "contract": "Temps partiel",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 35,
+   "why": [
+    "poste proche (stratégie)",
+    "format : temps partiel"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "alt_urls": []
+  },
+  "li-4496122534": {
+   "id": "li-4496122534",
+   "source": "LinkedIn",
+   "title": "Junior Strategy & Operations Analyst - E-Commerce & IA H/F",
+   "company": "MyOrigines",
+   "location": "Ajaccio",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/junior-strategy-operations-analyst-e-commerce-ia-h-f-at-myorigines-4496122534",
+   "published": "2026-12-09",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (strategy & operations)"
+   ],
+   "formats": [],
    "last_seen": "2026-12-09",
    "first_seen": "2026-12-09",
    "alt_urls": []
@@ -19341,6 +19551,18 @@
    "sources": {
     "wttj": 1994,
     "linkedin": 950,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-09 20:04 UTC",
+   "raw": 3083,
+   "kept": 687,
+   "new": 9,
+   "sources": {
+    "wttj": 2003,
+    "linkedin": 1080,
     "ats": 0,
     "rss": 0
    }
