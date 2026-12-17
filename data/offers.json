@@ -633,7 +633,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/tripica/jobs/chief-of-staff-stage-alternance-fin-d-etudes-h-f_paris",
-   "published": "2026-12-08",
+   "published": "2026-12-17",
    "contract": "internship",
    "remote": "partial",
    "company_size": "78",
@@ -1725,7 +1725,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/pony1/jobs/operations-manager-performance-safety_paris",
-   "published": "2026-11-30",
+   "published": "2026-12-17",
    "contract": "internship",
    "remote": "no",
    "company_size": "50",
@@ -5629,7 +5629,7 @@
     "poste cible (chief of staff)"
    ],
    "formats": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -15151,17 +15151,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-associate-at-inflowpay-4496083911",
    "published": "2026-11-29",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (founder associate)",
-    "format : freelance"
+    "poste cible (founder associate)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-17",
    "first_seen": "2026-11-29",
    "alt_urls": []
@@ -16026,16 +16023,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/associate-consultant-%E2%80%93-strat%C3%A9gie-politique-de-sant%C3%A9-cdi-at-iqvia-4496645415",
    "published": "2026-12-01",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-02",
@@ -16050,16 +16047,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-interne-en-strat%C3%A9gie-data-ia-h-f-at-cr%C3%A9dit-mutuel-ark%C3%A9a-4493431805",
    "published": "2026-12-04",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-02",
@@ -16827,7 +16824,7 @@
    "url": "https://fr.linkedin.com/jobs/view/business-operations-director-paris-at-alvarez-marsal-4497875090",
    "published": "2026-12-03",
    "contract": "Temporaire",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 25,
    "why": [
@@ -16835,7 +16832,7 @@
     "intitulé plutôt senior"
    ],
    "formats": [],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-17",
    "first_seen": "2026-12-03",
    "alt_urls": []
   },
@@ -17170,7 +17167,9 @@
    "formats": [],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-04",
-   "alt_urls": []
+   "alt_urls": [
+    "https://fr.linkedin.com/jobs/view/chief-of-staff-to-the-head-of-sales-at-mendo-4497385448"
+   ]
   },
   "wttj-99040a54-e602-4627-b372-742e5f185593": {
    "id": "wttj-99040a54-e602-4627-b372-742e5f185593",
@@ -17576,7 +17575,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "first_seen": "2026-12-04",
    "alt_urls": []
   },
@@ -17635,16 +17634,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-mission-strat%C3%A9gie-gouvernance-r%C3%A9seau-agent-f-h-cdi-at-abeille-assurances-4495813454",
    "published": "2026-11-27",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-04",
@@ -18127,7 +18126,7 @@
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-remanence-4499282355",
    "published": "2026-12-07",
    "contract": "Temporaire",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 40,
    "why": [
@@ -18738,7 +18737,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "first_seen": "2026-12-09",
    "alt_urls": []
   },
@@ -19680,17 +19679,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-associate-at-alassio-4500481361",
    "published": "2026-12-09",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (founder associate)",
-    "format : freelance"
+    "poste cible (founder associate)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-10",
    "alt_urls": []
@@ -19984,16 +19980,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/commercial-operations-business-analyst-at-accord-healthcare-4499141446",
    "published": "2026-12-11",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (operations)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-11",
@@ -20032,16 +20028,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/analyste-m-a-corporate-development-h-f-at-groupe-proseniors-4501371079",
    "published": "2026-12-08",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (corporate development)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-11",
@@ -20161,16 +20157,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/ai-strategy-business-transformation-%E2%80%93-consultant-e-junior-analyst-h-f-at-wavestone-4485511165",
    "published": "2026-12-07",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (strategy)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-12",
@@ -20637,16 +20633,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/analyste-strat%C3%A9gie-m-a-at-supratec-4499977681",
    "published": "2026-12-14",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-15",
@@ -20830,16 +20826,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-h-f-cdi-at-alliance-automotive-group-france-4502646879",
    "published": "2026-12-15",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 60,
    "why": [
     "poste cible (chief of staff)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-15",
@@ -21341,16 +21337,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-h-f-cdi-4502108752",
    "published": "2026-12-15",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 60,
    "why": [
     "poste cible (chief of staff)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-17",
@@ -21453,16 +21449,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-en-gestion-et-strat%C3%A9gie-agricole-h-f-at-jobagri-l-emploi-agricole-4502781850",
    "published": "2026-12-15",
-   "contract": "Freelance / contrat",
+   "contract": "Temps partiel",
    "remote": "fulltime",
    "company_size": "",
-   "score": 40,
+   "score": 35,
    "why": [
     "poste proche (stratégie)",
-    "format : freelance"
+    "format : temps partiel"
    ],
    "formats": [
-    "freelance"
+    "part_time"
    ],
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-17",
@@ -21516,21 +21512,60 @@
    "last_seen": "2026-12-17",
    "first_seen": "2026-12-17",
    "alt_urls": []
+  },
+  "wttj-89b6ec53-1ae5-4363-830b-aa2ab789205c": {
+   "id": "wttj-89b6ec53-1ae5-4363-830b-aa2ab789205c",
+   "source": "WTTJ",
+   "title": "Sales Operations & Accounting Assistant (F/H)",
+   "company": "Dipli",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/dipli/jobs/sales-administration-specialist-h-f_paris",
+   "published": "2026-12-17",
+   "contract": "internship",
+   "remote": "punctual",
+   "company_size": "45",
+   "score": 50,
+   "why": [
+    "poste proche (operations)",
+    "format : stage",
+    "profil : board, conseil, consulting"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "alt_urls": []
+  },
+  "li-4503715319": {
+   "id": "li-4503715319",
+   "source": "LinkedIn",
+   "title": "Strategy and Transformation Analyst",
+   "company": "Europcar Mobility Group",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/strategy-and-transformation-analyst-at-europcar-mobility-group-4503715319",
+   "published": "2026-12-17",
+   "contract": "Temps partiel",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 35,
+   "why": [
+    "poste proche (strategy)",
+    "format : temps partiel"
+   ],
+   "formats": [
+    "part_time"
+   ],
+   "last_seen": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-13 17:20 UTC",
-   "raw": 2774,
-   "kept": 744,
-   "new": 58,
-   "sources": {
-    "wttj": 1574,
-    "linkedin": 1200,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-13 17:46 UTC",
    "raw": 2774,
@@ -22235,6 +22270,18 @@
    "sources": {
     "wttj": 1636,
     "linkedin": 910,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-17 20:09 UTC",
+   "raw": 2592,
+   "kept": 612,
+   "new": 2,
+   "sources": {
+    "wttj": 1632,
+    "linkedin": 960,
     "ats": 0,
     "rss": 0
    }
