@@ -5774,7 +5774,7 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/associate-business-consultant-entry-level-life-sciences-consulting-at-veeva-systems-4479327998",
-   "published": "2026-11-27",
+   "published": "2026-12-19",
    "contract": "Freelance / contrat",
    "remote": "",
    "company_size": "",
@@ -5786,7 +5786,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -16678,7 +16678,7 @@
    "source": "WTTJ",
    "title": "Stage – Chef de projet Marketing & Développement Filières Durables (H/F)",
    "company": "InVivo",
-   "location": "Nogent-sur-Seine, La Défense",
+   "location": "La Défense, Nogent-sur-Seine",
    "countries": [
     "FR"
    ],
@@ -18104,11 +18104,11 @@
    "contract": "full_time",
    "remote": "punctual",
    "company_size": "180",
-   "score": 55,
+   "score": 50,
    "why": [
     "poste proche (strategy)",
     "format : stage",
-    "profil : automatisation, llm, conseil, consulting"
+    "profil : llm, conseil, consulting"
    ],
    "formats": [
     "internship"
@@ -22243,18 +22243,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-15 13:31 UTC",
-   "raw": 2773,
-   "kept": 735,
-   "new": 0,
-   "sources": {
-    "wttj": 1573,
-    "linkedin": 1200,
-    "ats": 0,
-    "rss": 0
-   }
-  },
-  {
    "at": "2026-11-15 20:39 UTC",
    "raw": 2775,
    "kept": 729,
@@ -22958,6 +22946,18 @@
    "sources": {
     "wttj": 1783,
     "linkedin": 1080,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-19 19:25 UTC",
+   "raw": 2933,
+   "kept": 726,
+   "new": 0,
+   "sources": {
+    "wttj": 1783,
+    "linkedin": 1150,
     "ats": 0,
     "rss": 0
    }
