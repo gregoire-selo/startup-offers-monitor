@@ -18127,7 +18127,7 @@
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-remanence-4499282355",
    "published": "2026-12-07",
    "contract": "Temporaire",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 40,
    "why": [
@@ -18738,7 +18738,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "first_seen": "2026-12-09",
    "alt_urls": []
   },
@@ -20196,7 +20196,7 @@
     "internship",
     "part_time"
    ],
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
    "first_seen": "2026-12-13",
    "alt_urls": []
   },
@@ -21793,7 +21793,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "first_seen": "2026-12-18",
    "alt_urls": []
   },
@@ -21939,7 +21939,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "first_seen": "2026-12-18",
    "alt_urls": []
   },
@@ -22289,18 +22289,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-16 14:58 UTC",
-   "raw": 2795,
-   "kept": 764,
-   "new": 52,
-   "sources": {
-    "wttj": 1615,
-    "linkedin": 1180,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-16 23:55 UTC",
    "raw": 2829,
@@ -23002,6 +22990,18 @@
    "raw": 2959,
    "kept": 743,
    "new": 2,
+   "sources": {
+    "wttj": 1769,
+    "linkedin": 1190,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-20 19:41 UTC",
+   "raw": 2959,
+   "kept": 742,
+   "new": 0,
    "sources": {
     "wttj": 1769,
     "linkedin": 1190,
