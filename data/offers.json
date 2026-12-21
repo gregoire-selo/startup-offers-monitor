@@ -6221,7 +6221,7 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-ceo-start-up-saas-janvier-2027-at-incenteev-4488181352",
-   "published": "2026-11-27",
+   "published": "2026-12-19",
    "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
@@ -6234,7 +6234,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -17345,16 +17345,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-at-tracklab-4497319399",
    "published": "2026-12-03",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-21",
    "first_seen": "2026-12-04",
@@ -17590,16 +17590,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/merchant-operations-optimization-associate-at-alma-4497688199",
    "published": "2026-12-14",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-21",
    "first_seen": "2026-12-04",
@@ -17650,7 +17650,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-04",
    "alt_urls": []
   },
@@ -18117,7 +18117,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-07",
    "alt_urls": []
   },
@@ -18131,7 +18131,7 @@
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-remanence-4499282355",
    "published": "2026-12-07",
    "contract": "Temporaire",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 40,
    "why": [
@@ -19985,16 +19985,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/commercial-operations-business-analyst-at-accord-healthcare-4499141446",
    "published": "2026-12-11",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-21",
    "first_seen": "2026-12-11",
@@ -20625,7 +20625,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-15",
    "alt_urls": []
   },
@@ -21287,7 +21287,7 @@
    "source": "WTTJ",
    "title": "Consultant(e) Junior en Transformation des Organisations et Transformation Digitale - Secteur de l'habitat - Stage – Paris ou Lyon",
    "company": "Groupe SCET HTC",
-   "location": "Paris, Lyon",
+   "location": "Lyon, Paris",
    "countries": [
     "FR"
    ],
@@ -21354,7 +21354,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "alt_urls": []
   },
@@ -21952,7 +21952,7 @@
    "source": "LinkedIn",
    "title": "Consultant interne en stratégie et organisation H/F",
    "company": "Crédit Mutuel Arkéa",
-   "location": "Le Cloître-Pleyben",
+   "location": "Brest",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-interne-en-strat%C3%A9gie-et-organisation-h-f-at-cr%C3%A9dit-mutuel-ark%C3%A9a-4502565323",
    "published": "2026-12-18",
@@ -22363,7 +22363,9 @@
    "formats": [],
    "last_seen": "2026-12-21",
    "first_seen": "2026-12-21",
-   "alt_urls": []
+   "alt_urls": [
+    "https://fr.linkedin.com/jobs/view/senior-sales-strategy-operations-at-walter-learning-4502990775"
+   ]
   },
   "wttj-ba825237-1dfd-4d59-94af-e36f5701a667": {
    "id": "wttj-ba825237-1dfd-4d59-94af-e36f5701a667",
@@ -22398,7 +22400,7 @@
    "source": "WTTJ",
    "title": "Stagiaire consultant, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Paris, Lyon",
+   "location": "Lyon, Paris",
    "countries": [
     "FR"
    ],
@@ -22424,7 +22426,7 @@
    "source": "WTTJ",
    "title": "Consultant junior, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Paris, Lyon",
+   "location": "Lyon, Paris",
    "countries": [
     "FR"
    ],
@@ -22444,21 +22446,33 @@
    "last_seen": "2026-12-21",
    "first_seen": "2026-12-21",
    "alt_urls": []
+  },
+  "wttj-e85553cd-e908-4a8d-882f-eff909498537": {
+   "id": "wttj-e85553cd-e908-4a8d-882f-eff909498537",
+   "source": "WTTJ",
+   "title": "Chargé de mission et coordination de projets F/H",
+   "company": "Etablissement français du sang",
+   "location": "Saint-Denis",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/etablissement-francais-du-sang-1/jobs/charge-de-mission-et-coordination-de-projets-f-h_la-plaine-saint-denis",
+   "published": "2026-12-21",
+   "contract": "full_time",
+   "remote": "unknown",
+   "company_size": "9666",
+   "score": 30,
+   "why": [
+    "poste proche (chargé de mission)",
+    "profil : école de commerce, conseil"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-17 15:35 UTC",
-   "raw": 2831,
-   "kept": 809,
-   "new": 27,
-   "sources": {
-    "wttj": 1631,
-    "linkedin": 1200,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-17 23:14 UTC",
    "raw": 2829,
@@ -23163,6 +23177,18 @@
    "sources": {
     "wttj": 1763,
     "linkedin": 1040,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-21 22:47 UTC",
+   "raw": 2941,
+   "kept": 703,
+   "new": 1,
+   "sources": {
+    "wttj": 1761,
+    "linkedin": 1180,
     "ats": 0,
     "rss": 0
    }
