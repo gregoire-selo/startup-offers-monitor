@@ -821,7 +821,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/theodo/jobs/associate-product-manager-stage-de-fin-d-etudes-paris-theodo-healthtech_paris",
-   "published": "2026-12-07",
+   "published": "2026-12-22",
    "contract": "internship",
    "remote": "punctual",
    "company_size": "200",
@@ -9008,7 +9008,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/klima-school-andromede/jobs/stage-bras-droit-du-ceo-coo_nanterre",
-   "published": "2026-12-14",
+   "published": "2026-12-22",
    "contract": "internship",
    "remote": "punctual",
    "company_size": "12",
@@ -10746,15 +10746,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-excellence-director-at-ubisoft-paris-studio-4491311483",
    "published": "2026-12-10",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 25,
+   "score": 45,
    "why": [
     "poste cible (business operations)",
+    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [],
+   "formats": [
+    "freelance"
+   ],
    "last_seen": "2026-12-22",
    "first_seen": "2026-11-18",
    "alt_urls": []
@@ -16680,7 +16683,7 @@
    "source": "WTTJ",
    "title": "Stage – Chef de projet Marketing & Développement Filières Durables (H/F)",
    "company": "InVivo",
-   "location": "La Défense, Nogent-sur-Seine",
+   "location": "Nogent-sur-Seine, La Défense",
    "countries": [
     "FR"
    ],
@@ -17374,15 +17377,18 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/business-operations-lead-at-merge-4498525132",
    "published": "2026-12-04",
-   "contract": "Temporaire",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 25,
+   "score": 45,
    "why": [
     "poste cible (business operations)",
+    "format : freelance",
     "intitulé plutôt senior"
    ],
-   "formats": [],
+   "formats": [
+    "freelance"
+   ],
    "last_seen": "2026-12-22",
    "first_seen": "2026-12-04",
    "alt_urls": []
@@ -17582,7 +17588,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "first_seen": "2026-12-04",
    "alt_urls": []
   },
@@ -18136,7 +18142,7 @@
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-at-remanence-4499282355",
    "published": "2026-12-07",
    "contract": "Temporaire",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 40,
    "why": [
@@ -20630,7 +20636,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "first_seen": "2026-12-15",
    "alt_urls": []
   },
@@ -20835,7 +20841,7 @@
    "location": "Levallois-Perret",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-h-f-cdi-at-alliance-automotive-group-france-4502646879",
-   "published": "2026-12-15",
+   "published": "2026-12-22",
    "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
@@ -21349,7 +21355,7 @@
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-h-f-cdi-4502108752",
    "published": "2026-12-15",
    "contract": "Freelance / contrat",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 60,
    "why": [
@@ -21359,7 +21365,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "first_seen": "2026-12-17",
    "alt_urls": []
   },
@@ -22725,7 +22731,7 @@
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-%E2%80%93-espagne-at-protected-eu-4504074999",
    "published": "2026-12-21",
    "contract": "Freelance / contrat",
-   "remote": "fulltime",
+   "remote": "",
    "company_size": "",
    "score": 40,
    "why": [
@@ -22786,21 +22792,112 @@
    "last_seen": "2026-12-22",
    "first_seen": "2026-12-22",
    "alt_urls": []
+  },
+  "wttj-3d7e96d1-fdcc-493e-bf66-0a5a9f67cddd": {
+   "id": "wttj-3d7e96d1-fdcc-493e-bf66-0a5a9f67cddd",
+   "source": "WTTJ",
+   "title": "Operations Tools & Analytics Intern",
+   "company": "Electra",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/electra/jobs/operations-tools-analytics-intern_paris",
+   "published": "2026-12-22",
+   "contract": "internship",
+   "remote": "punctual",
+   "company_size": "280",
+   "score": 45,
+   "why": [
+    "poste proche (operations)",
+    "format : stage",
+    "profil : automation, board"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "alt_urls": []
+  },
+  "wttj-b062a9cb-dbb9-4737-b445-4e495fd0fe77": {
+   "id": "wttj-b062a9cb-dbb9-4737-b445-4e495fd0fe77",
+   "source": "WTTJ",
+   "title": "Stage - 6 mois - Analyste Fonds Investissement Immobiliers F/H",
+   "company": "Natixis",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-analyste-fonds-investissement-immobiliers-f-h_paris",
+   "published": "2026-12-22",
+   "contract": "internship",
+   "remote": "punctual",
+   "company_size": "13600",
+   "score": 45,
+   "why": [
+    "format : stage, temps partiel",
+    "profil : école de commerce, conseil, consulting"
+   ],
+   "formats": [
+    "internship",
+    "part_time"
+   ],
+   "last_seen": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "alt_urls": []
+  },
+  "li-4505426661": {
+   "id": "li-4505426661",
+   "source": "LinkedIn",
+   "title": "Operations Associate",
+   "company": "Harmattan AI",
+   "location": "Orly",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/operations-associate-at-harmattan-ai-4505426661",
+   "published": "2026-12-22",
+   "contract": "Freelance / contrat",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste proche (operations)",
+    "format : freelance"
+   ],
+   "formats": [
+    "freelance"
+   ],
+   "last_seen": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "alt_urls": []
+  },
+  "li-4504475181": {
+   "id": "li-4504475181",
+   "source": "LinkedIn",
+   "title": "Deep Tech & Innovation Consulting Intern",
+   "company": "Hello Tomorrow",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/deep-tech-innovation-consulting-intern-at-hello-tomorrow-4504475181",
+   "published": "2026-12-22",
+   "contract": "Freelance / contrat",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "format : stage, freelance",
+    "profil : consulting"
+   ],
+   "formats": [
+    "internship",
+    "freelance"
+   ],
+   "last_seen": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-18 15:12 UTC",
-   "raw": 2777,
-   "kept": 842,
-   "new": 21,
-   "sources": {
-    "wttj": 1587,
-    "linkedin": 1190,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-18 22:46 UTC",
    "raw": 2780,
@@ -23505,6 +23602,18 @@
    "sources": {
     "wttj": 1777,
     "linkedin": 1140,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-22 21:10 UTC",
+   "raw": 2837,
+   "kept": 650,
+   "new": 4,
+   "sources": {
+    "wttj": 1767,
+    "linkedin": 1070,
     "ats": 0,
     "rss": 0
    }
