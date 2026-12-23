@@ -5983,7 +5983,7 @@
    "location": "Lille et périphérie",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/finance-strategy-ops-analyst-f-h-at-pennylane-4487511989",
-   "published": "2026-11-26",
+   "published": "2026-12-18",
    "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
@@ -5992,7 +5992,7 @@
     "poste cible (strategy & ops)"
    ],
    "formats": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-23",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -16063,7 +16063,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "first_seen": "2026-12-02",
    "alt_urls": []
   },
@@ -16555,7 +16555,7 @@
    "published": "2026-12-03",
    "contract": "internship",
    "remote": "partial",
-   "company_size": "90",
+   "company_size": "120",
    "score": 60,
    "why": [
     "poste proche (strategy)",
@@ -18831,7 +18831,8 @@
    "last_seen": "2026-12-23",
    "first_seen": "2026-12-09",
    "alt_urls": [
-    "https://fr.linkedin.com/jobs/view/analyste-m-a-corporate-development-at-galadrim-4499341399"
+    "https://fr.linkedin.com/jobs/view/analyste-m-a-corporate-development-at-galadrim-4499341399",
+    "https://fr.linkedin.com/jobs/view/analyste-m-a-corporate-development-at-galadrim-4504696430"
    ]
   },
   "li-4491592142": {
@@ -19993,16 +19994,16 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/commercial-operations-business-analyst-at-accord-healthcare-4499141446",
    "published": "2026-12-11",
-   "contract": "Temps partiel",
+   "contract": "Freelance / contrat",
    "remote": "fulltime",
    "company_size": "",
-   "score": 35,
+   "score": 40,
    "why": [
     "poste proche (operations)",
-    "format : temps partiel"
+    "format : freelance"
    ],
    "formats": [
-    "part_time"
+    "freelance"
    ],
    "last_seen": "2026-12-23",
    "first_seen": "2026-12-11",
@@ -20337,7 +20338,9 @@
    ],
    "last_seen": "2026-12-23",
    "first_seen": "2026-12-15",
-   "alt_urls": []
+   "alt_urls": [
+    "https://fr.linkedin.com/jobs/view/strategy-operations-analyst-intern-paris-at-papernest-4498551787"
+   ]
   },
   "wttj-8f8a83fd-53d4-4f0d-a0a2-41204f4f4da4": {
    "id": "wttj-8f8a83fd-53d4-4f0d-a0a2-41204f4f4da4",
@@ -20633,7 +20636,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "first_seen": "2026-12-15",
    "alt_urls": []
   },
@@ -21362,7 +21365,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "first_seen": "2026-12-17",
    "alt_urls": []
   },
@@ -21919,17 +21922,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-to-chief-operation-officer-at-sia-4504121049",
    "published": "2026-12-18",
-   "contract": "Temps partiel",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 55,
+   "score": 40,
    "why": [
-    "poste cible (chief of staff)",
-    "format : temps partiel"
+    "poste cible (chief of staff)"
    ],
-   "formats": [
-    "part_time"
-   ],
+   "formats": [],
    "last_seen": "2026-12-23",
    "first_seen": "2026-12-18",
    "alt_urls": []
@@ -22765,7 +22765,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "first_seen": "2026-12-22",
    "alt_urls": []
   },
@@ -22993,21 +22993,103 @@
    "last_seen": "2026-12-23",
    "first_seen": "2026-12-23",
    "alt_urls": []
+  },
+  "wttj-89c19fb5-dcdb-4393-bc64-9253ba037772": {
+   "id": "wttj-89c19fb5-dcdb-4393-bc64-9253ba037772",
+   "source": "WTTJ",
+   "title": "Business Operations & AI Intern (Paris)",
+   "company": "Olyzon",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/olyzon/jobs/9a478435-f484-4fcf-a4c4-3b0581e32df5",
+   "published": "2026-12-21",
+   "contract": "internship",
+   "remote": "no",
+   "company_size": "",
+   "score": 80,
+   "why": [
+    "poste cible (business operations)",
+    "format : stage",
+    "démarrage début 2027 / ASAP",
+    "profil : automation, no-code, pricing"
+   ],
+   "formats": [
+    "internship"
+   ],
+   "last_seen": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "alt_urls": []
+  },
+  "li-4497100616": {
+   "id": "li-4497100616",
+   "source": "LinkedIn",
+   "title": "Chief of Staff M/F/Mx",
+   "company": "Trustpair",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/chief-of-staff-m-f-mx-at-trustpair-4497100616",
+   "published": "2026-12-03",
+   "contract": "Temporaire",
+   "remote": "",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (chief of staff)"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "alt_urls": []
+  },
+  "li-4504693588": {
+   "id": "li-4504693588",
+   "source": "LinkedIn",
+   "title": "Attaché(e) de Président / Chief of Staff - anglais courant",
+   "company": "TALENTS UNIS",
+   "location": "Ville de Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/attach%C3%A9-e-de-pr%C3%A9sident-chief-of-staff-anglais-courant-at-talents-unis-4504693588",
+   "published": "2026-12-23",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste cible (chief of staff)"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "alt_urls": []
+  },
+  "li-4504698957": {
+   "id": "li-4504698957",
+   "source": "LinkedIn",
+   "title": "Analyste en Stratégie d'Innovation – Consumer Goods – F/H",
+   "company": "Accenture France",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/analyste-en-strat%C3%A9gie-d-innovation-%E2%80%93-consumer-goods-%E2%80%93-f-h-at-accenture-france-4504698957",
+   "published": "2026-12-23",
+   "contract": "Freelance / contrat",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 40,
+   "why": [
+    "poste proche (stratégie)",
+    "format : freelance"
+   ],
+   "formats": [
+    "freelance"
+   ],
+   "last_seen": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-19 15:21 UTC",
-   "raw": 3052,
-   "kept": 748,
-   "new": 19,
-   "sources": {
-    "wttj": 1862,
-    "linkedin": 1190,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-19 22:49 UTC",
    "raw": 3061,
@@ -23712,6 +23794,18 @@
    "sources": {
     "wttj": 1747,
     "linkedin": 1010,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-23 20:58 UTC",
+   "raw": 2943,
+   "kept": 701,
+   "new": 4,
+   "sources": {
+    "wttj": 1743,
+    "linkedin": 1200,
     "ats": 0,
     "rss": 0
    }
