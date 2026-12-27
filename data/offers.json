@@ -5992,7 +5992,7 @@
     "poste cible (strategy & ops)"
    ],
    "formats": [],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -19694,17 +19694,14 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/founder-associate-at-alassio-4500481361",
    "published": "2026-12-09",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 60,
+   "score": 40,
    "why": [
-    "poste cible (founder associate)",
-    "format : freelance"
+    "poste cible (founder associate)"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-27",
    "first_seen": "2026-12-10",
    "alt_urls": []
@@ -22419,7 +22416,7 @@
    "source": "WTTJ",
    "title": "Stagiaire consultant, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Paris, Lyon",
+   "location": "Lyon, Paris",
    "countries": [
     "FR"
    ],
@@ -22445,7 +22442,7 @@
    "source": "WTTJ",
    "title": "Consultant junior, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Paris, Lyon",
+   "location": "Lyon, Paris",
    "countries": [
     "FR"
    ],
@@ -22773,7 +22770,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "first_seen": "2026-12-22",
    "alt_urls": []
   },
@@ -22974,7 +22971,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
    "first_seen": "2026-12-23",
    "alt_urls": []
   },
@@ -23061,7 +23058,7 @@
    "url": "https://fr.linkedin.com/jobs/view/attach%C3%A9-e-de-pr%C3%A9sident-chief-of-staff-anglais-courant-at-talents-unis-4504693588",
    "published": "2026-12-23",
    "contract": "Temporaire",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 40,
    "why": [
@@ -23413,18 +23410,15 @@
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-confirm%C3%A9-business-strategy-f-h-at-the-salmon-consulting-4506323588",
    "published": "2026-12-25",
-   "contract": "Freelance / contrat",
+   "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
-   "score": 45,
+   "score": 25,
    "why": [
     "poste proche (strategy)",
-    "format : freelance",
     "profil : consulting"
    ],
-   "formats": [
-    "freelance"
-   ],
+   "formats": [],
    "last_seen": "2026-12-27",
    "first_seen": "2026-12-25",
    "alt_urls": []
@@ -23558,21 +23552,31 @@
    "last_seen": "2026-12-27",
    "first_seen": "2026-12-27",
    "alt_urls": []
+  },
+  "li-4504093376": {
+   "id": "li-4504093376",
+   "source": "LinkedIn",
+   "title": "Strategy & Operations - Bras droit Directeur Commercial",
+   "company": "Climb",
+   "location": "Paris",
+   "countries": [],
+   "url": "https://fr.linkedin.com/jobs/view/strategy-operations-bras-droit-directeur-commercial-at-climb-4504093376",
+   "published": "2026-12-22",
+   "contract": "Temporaire",
+   "remote": "fulltime",
+   "company_size": "",
+   "score": 25,
+   "why": [
+    "poste cible (bras droit)",
+    "intitulé plutôt senior"
+   ],
+   "formats": [],
+   "last_seen": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-23 17:31 UTC",
-   "raw": 3044,
-   "kept": 723,
-   "new": 18,
-   "sources": {
-    "wttj": 1894,
-    "linkedin": 1150,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-24 02:41 UTC",
    "raw": 3062,
@@ -24277,6 +24281,18 @@
    "sources": {
     "wttj": 1648,
     "linkedin": 1080,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-27 20:16 UTC",
+   "raw": 2848,
+   "kept": 665,
+   "new": 1,
+   "sources": {
+    "wttj": 1648,
+    "linkedin": 1200,
     "ats": 0,
     "rss": 0
    }
