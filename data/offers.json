@@ -633,7 +633,7 @@
     "FR"
    ],
    "url": "https://www.welcometothejungle.com/fr/companies/tripica/jobs/chief-of-staff-stage-alternance-fin-d-etudes-h-f_paris",
-   "published": "2026-12-17",
+   "published": "2026-12-29",
    "contract": "internship",
    "remote": "partial",
    "company_size": "78",
@@ -5991,7 +5991,7 @@
     "poste cible (strategy & ops)"
    ],
    "formats": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-11-13",
    "alt_urls": []
   },
@@ -9975,9 +9975,9 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/strategy-consulting-intern-tmt-m-f-d-at-altman-solon-4296080452",
-   "published": "2026-11-29",
+   "published": "2026-12-21",
    "contract": "Temporaire",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 40,
    "why": [
@@ -9988,7 +9988,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-11-17",
    "alt_urls": []
   },
@@ -13258,7 +13258,7 @@
    "location": "Paris",
    "countries": [],
    "url": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-en-strat%C3%A9gie-%E2%80%93-banque-h-f-at-tenzing-conseil-4493639157",
-   "published": "2026-12-23",
+   "published": "2026-12-29",
    "contract": "Temporaire",
    "remote": "fulltime",
    "company_size": "",
@@ -13268,7 +13268,7 @@
     "profil : conseil"
    ],
    "formats": [],
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-11-23",
    "alt_urls": []
   },
@@ -18124,7 +18124,7 @@
    "formats": [
     "internship"
    ],
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-12-07",
    "alt_urls": []
   },
@@ -20638,7 +20638,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-12-15",
    "alt_urls": []
   },
@@ -21300,7 +21300,7 @@
    "source": "WTTJ",
    "title": "Consultant(e) Junior en Transformation des Organisations et Transformation Digitale - Secteur de l'habitat - Stage – Paris ou Lyon",
    "company": "Groupe SCET HTC",
-   "location": "Lyon, Paris",
+   "location": "Paris, Lyon",
    "countries": [
     "FR"
    ],
@@ -21367,7 +21367,7 @@
    "formats": [
     "freelance"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-12-17",
    "alt_urls": []
   },
@@ -22415,7 +22415,7 @@
    "source": "WTTJ",
    "title": "Stagiaire consultant, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Lyon, Paris",
+   "location": "Paris, Lyon",
    "countries": [
     "FR"
    ],
@@ -22441,7 +22441,7 @@
    "source": "WTTJ",
    "title": "Consultant junior, F/H, Paris ou Lyon ",
    "company": "IAC",
-   "location": "Lyon, Paris",
+   "location": "Paris, Lyon",
    "countries": [
     "FR"
    ],
@@ -22735,7 +22735,7 @@
    "url": "https://fr.linkedin.com/jobs/view/operations-associate-%E2%80%93-espagne-at-protected-eu-4504074999",
    "published": "2026-12-21",
    "contract": "Freelance / contrat",
-   "remote": "",
+   "remote": "fulltime",
    "company_size": "",
    "score": 40,
    "why": [
@@ -23548,7 +23548,7 @@
     "internship",
     "part_time"
    ],
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-12-27",
    "alt_urls": []
   },
@@ -23570,7 +23570,7 @@
     "intitulé plutôt senior"
    ],
    "formats": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "first_seen": "2026-12-27",
    "alt_urls": []
   },
@@ -23722,21 +23722,90 @@
    "last_seen": "2026-12-29",
    "first_seen": "2026-12-29",
    "alt_urls": []
+  },
+  "wttj-1ddea040-fd22-4d19-b448-adc1d205e2cc": {
+   "id": "wttj-1ddea040-fd22-4d19-b448-adc1d205e2cc",
+   "source": "WTTJ",
+   "title": "CDI - Chargé de mission - H/F",
+   "company": "Médiaperformances",
+   "location": "Courbevoie",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/mediaperformances/jobs/cdi-chief-of-staff-h-f_courbevoie",
+   "published": "2026-12-24",
+   "contract": "full_time",
+   "remote": "partial",
+   "company_size": "152",
+   "score": 30,
+   "why": [
+    "poste proche (chargé de mission)",
+    "format : alternance",
+    "profil : conseil"
+   ],
+   "formats": [
+    "alternance"
+   ],
+   "last_seen": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "alt_urls": []
+  },
+  "wttj-80b7ed6c-a3db-40f0-b4b6-2ca5daaa7caf": {
+   "id": "wttj-80b7ed6c-a3db-40f0-b4b6-2ca5daaa7caf",
+   "source": "WTTJ",
+   "title": "Stagiaire Consultant en Stratégie pôle Aviation- F/H",
+   "company": "BDO France",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/bdo-france-corporate-finance/jobs/stagiaire-consultant-en-strategie-pole-aviation-f-h_paris_BF_ZM8jMbJ",
+   "published": "2026-12-29",
+   "contract": "internship",
+   "remote": "unknown",
+   "company_size": "2400",
+   "score": 60,
+   "why": [
+    "poste proche (stratégie)",
+    "format : stage, temps partiel",
+    "profil : conseil, consulting"
+   ],
+   "formats": [
+    "internship",
+    "part_time"
+   ],
+   "last_seen": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "alt_urls": []
+  },
+  "wttj-a772b406-2c3f-42d8-b660-e4b7be6e9fbb": {
+   "id": "wttj-a772b406-2c3f-42d8-b660-e4b7be6e9fbb",
+   "source": "WTTJ",
+   "title": "Stage - Assistant.e commercial Francophonie & Sports - H/F",
+   "company": "Groupe TF1",
+   "location": "Boulogne-Billancourt",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.welcometothejungle.com/fr/companies/groupe-tf1/jobs/stage-assistant-e-commercial-francophonie-sports-h-f_boulogne-billancourt_f7yytg62",
+   "published": "2026-12-24",
+   "contract": "internship",
+   "remote": "unknown",
+   "company_size": "2604",
+   "score": 30,
+   "why": [
+    "format : stage, temps partiel"
+   ],
+   "formats": [
+    "internship",
+    "part_time"
+   ],
+   "last_seen": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "alt_urls": []
   }
  },
  "runs": [
-  {
-   "at": "2026-11-25 00:15 UTC",
-   "raw": 3024,
-   "kept": 692,
-   "new": 4,
-   "sources": {
-    "wttj": 1874,
-    "linkedin": 1150,
-    "ats": 0,
-    "rss": 0
-   }
-  },
   {
    "at": "2026-11-25 16:53 UTC",
    "raw": 3072,
@@ -24441,6 +24510,18 @@
    "sources": {
     "wttj": 1678,
     "linkedin": 1190,
+    "ats": 0,
+    "rss": 0
+   }
+  },
+  {
+   "at": "2026-12-29 14:38 UTC",
+   "raw": 2825,
+   "kept": 633,
+   "new": 3,
+   "sources": {
+    "wttj": 1665,
+    "linkedin": 1160,
     "ats": 0,
     "rss": 0
    }
